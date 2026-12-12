@@ -1,4 +1,4 @@
-FROM homeassistant/home-assistant:2026.11.3
+FROM homeassistant/home-assistant:2026.12.2
 
 COPY run.sh /etc/services.d/home-assistant/run
 
